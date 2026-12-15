@@ -18,7 +18,7 @@ import yt_dlp
 #  CONFIGURAÇÃO — edite aqui antes de rodar
 # ──────────────────────────────────────────────
 
-URL = "https://www.youtube.com/live/4x-r3jGoOvE"
+URL = "https://youtu.be/gjR6eLZjxrE?si=qECbW9ErFy3mX8zP"
 PASTA = "meus_videos_youtube"
 QUALIDADE = "melhor"   # 'melhor', 'menor', '1080', '720', '480', '360'
 

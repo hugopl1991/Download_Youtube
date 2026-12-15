@@ -1,0 +1,6 @@
+# Dependências do projeto YouTube Downloader
+# Instale com: pip install -r requirements.txt
+# Dica: mantenha o yt-dlp sempre atualizado com: pip install -U yt-dlp
+
+yt-dlp
+requests

@@ -1,1 +1,35 @@
-ffmpeg_bin/*.exe
+# Pastas de downloads
+meus_videos_youtube/
+meus_audios_youtube/
+downloads/
+
+# Arquivos de mídia baixados fora das pastas padrão
+*.mp4
+*.mkv
+*.webm
+*.mp3
+*.m4a
+*.wav
+*.flac
+*.opus
+*.aac
+*.ogg
+*.part
+*.ytdl
+
+# Binários e arquivos temporários do FFmpeg
+ffmpeg_bin/
+
+# Python e ambientes virtuais
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Sistema / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
