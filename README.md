@@ -17,9 +17,11 @@ Scripts em Python para baixar vídeos, áudios e playlists do **YouTube** utiliz
 
 ## 📂 Estrutura do Projeto
 
-- `Download_video_v2.py` — Script principal para download de vídeos em MP4 com barra de progresso, escolha de qualidade e download automático do FFmpeg.
-- `download_audio_v2.py` — Script para download de áudio com seleção de formato, bitrate, suporte a playlists e detecção/download automático do FFmpeg.
-- `download_video.py` — Versão simplificada para download rápido de vídeo.
+- `app.py` — Aplicativo desktop moderno em **CustomTkinter** (tema escuro) para baixar vídeos, áudios e playlists sem usar o terminal.
+- `dependency_manager.py` — Verifica e instala dependências ausentes automaticamente ao abrir o app e permite atualizá-las com um clique.
+- `downloader_core.py` — Módulo unificado de download (vídeo, áudio, playlists, progresso e detecção/download automático do FFmpeg).
+- `Download_video_v2.py` — Script CLI para download de vídeos em MP4 com barra de progresso, escolha de qualidade e download automático do FFmpeg.
+- `download_audio_v2.py` — Script CLI para download de áudio com seleção de formato, bitrate, suporte a playlists e detecção/download automático do FFmpeg.
 - `requirements.txt` — Dependências Python do projeto.
 
 ---
@@ -44,7 +46,23 @@ pip install -r requirements.txt
 
 ## ▶️ Como Usar
 
-### Baixar Vídeo (`Download_video_v2.py`)
+### Aplicativo Desktop (`app.py`)
+
+```bash
+python app.py
+```
+
+- **Instalação automática:** ao abrir `app.py`, o aplicativo detecta se falta alguma dependência (`yt-dlp`, `requests`, `customtkinter`) e instala automaticamente antes de abrir a tela principal.
+- **Atualização com 1 clique:** use o botão **↻ Atualizar dependências** no topo do aplicativo sempre que precisar atualizar o `yt-dlp` ou os demais pacotes (com opção de reiniciar o app automaticamente).
+- Na janela do aplicativo, basta colar o link do YouTube, escolher **Vídeo (MP4)** ou **Áudio**, selecionar a qualidade/formato, definir a pasta de destino e clicar em **Baixar agora**.
+
+> **Opcional — gerar executável (`.exe`) no Windows:**
+> ```bash
+> pip install pyinstaller
+> pyinstaller --noconsole --onefile --name "YouTubeDownloader" app.py
+> ```
+
+### Baixar Vídeo via Terminal (`Download_video_v2.py`)
 
 ```bash
 # Usando a URL e configurações padrão definidas no topo do arquivo
