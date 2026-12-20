@@ -59,7 +59,7 @@ python app.py
 > **Opcional — gerar executável (`.exe`) no Windows:**
 > ```bash
 > pip install pyinstaller
-> pyinstaller --noconsole --onefile --name "YouTubeDownloader" app.py
+> pyinstaller --noconsole --onefile --collect-all customtkinter --name "YouTubeDownloader" app.py
 > ```
 
 ### Baixar Vídeo via Terminal (`Download_video_v2.py`)
