@@ -1,21 +1,21 @@
-# 🎬 YouTube Downloader (Python + yt-dlp)
+#  YouTube Downloader (Python + yt-dlp)
 
 Scripts em Python para baixar vídeos, áudios e playlists do **YouTube** utilizando **yt-dlp** com suporte ao **FFmpeg** para conversão e merge automáticos.
 
 ---
 
-## 🚀 Funcionalidades
+##  Funcionalidades
 
-- ✔️ Download de vídeos em **MP4** com escolha de qualidade (`melhor`, `menor`, `1080`, `720`, `480`, `360`)
-- ✔️ Download e conversão de áudio para **MP3, M4A, WAV, FLAC, OPUS, AAC ou OGG** com bitrate configurável
-- ✔️ Suporte a vídeos individuais e playlists completas
-- ✔️ Detecção e download automático do **FFmpeg** no Windows (`ffmpeg_bin/`)
-- ✔️ Organização automática em pastas dedicadas (`meus_videos_youtube/` e `meus_audios_youtube/`)
-- ✔️ Exibição de progresso do download e status da conversão
+- ️ Download de vídeos em **MP4** com escolha de qualidade (`melhor`, `menor`, `1080`, `720`, `480`, `360`)
+- ️ Download e conversão de áudio para **MP3, M4A, WAV, FLAC, OPUS, AAC ou OGG** com bitrate configurável
+- ️ Suporte a vídeos individuais e playlists completas
+- ️ Detecção e download automático do **FFmpeg** no Windows (`ffmpeg_bin/`)
+- ️ Organização automática em pastas dedicadas (`meus_videos_youtube/` e `meus_audios_youtube/`)
+- ️ Exibição de progresso do download e status da conversão
 
 ---
 
-## 📂 Estrutura do Projeto
+##  Estrutura do Projeto
 
 - `app.py` — Aplicativo desktop moderno em **CustomTkinter** (tema escuro) para baixar vídeos, áudios e playlists sem usar o terminal.
 - `dependency_manager.py` — Verifica e instala dependências ausentes automaticamente ao abrir o app e permite atualizá-las com um clique.
@@ -26,7 +26,7 @@ Scripts em Python para baixar vídeos, áudios e playlists do **YouTube** utiliz
 
 ---
 
-## 🛠️ Requisitos e Instalação
+## ️ Requisitos e Instalação
 
 - **Python 3.9+**
 - **FFmpeg** *(opcional no Windows: os scripts principais baixam automaticamente em `ffmpeg_bin/` caso não esteja no `PATH`)*
@@ -44,7 +44,7 @@ pip install -r requirements.txt
 
 ---
 
-## ▶️ Como Usar
+## ️ Como Usar
 
 ### Aplicativo Desktop (`app.py`)
 
@@ -90,14 +90,14 @@ Formatos aceitos: `mp3`, `m4a`, `wav`, `flac`, `opus`, `aac`, `ogg`.
 
 ---
 
-## 📄 Licença
+##  Licença
 
 Uso educacional e pessoal.  
 Respeite sempre os termos de uso do YouTube e os direitos autorais do conteúdo baixado.
 
 ---
 
-## 👨‍💻 Autor
+##  Autor
 
 **Hugo Lima**  
 Projeto pessoal para automação de downloads via Python.
